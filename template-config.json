@@ -5,7 +5,7 @@
       "icon": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/v0.1.134/public/app-icon-512.png",
       "name": "OpenMausBot",
       "source": {
-        "image": "ghcr.io/two-workspaces/openmausbot:fa79ab0"
+        "image": "ghcr.io/two-workspaces/openmausbot:7db2a26"
       },
       "deploy": {
         "healthcheckPath": "/api/health",
