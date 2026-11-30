@@ -4,7 +4,7 @@
 # Caddy moves into this container and is the only thing on $PORT.
 FROM caddy:2.11.9 AS caddy
 
-FROM ghcr.io/milind-soni/openmausbot:v0.1.181
+FROM ghcr.io/milind-soni/openmausbot:v0.1.187
 USER root
 # tini reaps the exited Chrome helpers the bots' browsers leave behind (upstream's `init: true`);
 # On Railway tini is not PID 1, so it runs as a child subreaper (-s) to still collect them.
