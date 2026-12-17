@@ -60,6 +60,8 @@ Notes and limits:
 - The bots' browser is a full Chrome, started per bot when it browses. Browsing bots need more RAM than chat alone, so the Free plan's 0.5 GB is too small for them.
 - A redeploy waits up to `RAILWAY_DEPLOYMENT_DRAINING_SECONDS` (30) for running bot turns to stop cleanly.
 - Grok Build and voice features are desktop-app or extra-key features and are not set up here.
+- Updating a deploy from before v0.1.194: Grok and Cursor became one engine, Grok Build. Bots that used the old Grok or Cursor engine ask you to choose an engine again; their conversations stay readable.
+- Leave `OMB_EXTENSION_IDS` unset: upstream keeps sign-in for the MausBot Chrome extension off until its follow-up ships.
 
 ## Why Deploy OpenMausBot on Railway?
 
